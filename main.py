@@ -33,7 +33,7 @@ def main():
         print("[*] Generating official PDF report...")
         rg = ReportGenerator(db)
         out_path = config.REPORTS_DIR / "AetherHound_CLI_Report.pdf"
-        rg.generate_pdf_report(out_path)
+        rg.generate_pdf_report(str(out_path))
         print(f"[+] Report generated at: {out_path}")
         return
 
